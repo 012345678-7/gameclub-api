@@ -1,0 +1,15 @@
+{
+  "name": "gameclub-api",
+  "version": "2.0.0",
+  "description": "Game Club API Server",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2"
+  }
+}
